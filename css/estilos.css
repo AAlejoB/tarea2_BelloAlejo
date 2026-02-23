@@ -1,0 +1,41 @@
+/* RESET basico, para el BoxModel */
+* {
+    margin : 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    margin: 2,5%;
+    padding: 1%;
+    color: orange;
+    background-color: #000;
+}
+
+#banner_principal {
+    width: 10%;
+    margin-left: 15%;
+}
+
+
+/* Mobile First. PARA MOBILE */
+/* estilos header */
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* MQ */
+@media (min-width: 768px) {
+    #contenedor-main {
+        flex-direction: row; 
+        flex-wrap: wrap;     
+        justify-content: space-around;
+    }
+    
+    .perfume{
+        width: 20%; 
+    }
+}
